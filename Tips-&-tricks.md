@@ -2,7 +2,7 @@
 Do not name the java file with the same name as an existing java class that you will use, otherwise there will be conflicts.
 
 ## Adding the plugin
-You can add the plugin with this command in an *administrator* terminal:
+You can add the plugin with this command in an *administrator* PowerShell:
 ```
 cordova plugin add ../path/to/my/plugin/relative/to/project --link
 ```
