@@ -1,4 +1,4 @@
-## Careful with the name of the java files
+## Be careful with the name of the java files
 Do not name the java file with the same name as an existing java class that you will use, otherwise there will be conflicts.
 
 ## Adding the plugin
